@@ -198,6 +198,8 @@ Mobile Harness uses Claude Code's Anthropic-compatible API protocol. You can con
 | **OpenRouter** | Gateway | Supported | Supported | `Supported` | Routes compatible models through one API key |
 | **DeepSeek** | Direct Key | Supported | Supported | `Supported` | Anthropic-compatible endpoint |
 | **Kimi** | Direct Key | Supported | Supported | `Supported` | Anthropic-compatible Moonshot endpoint |
+| **Venice AI** | Direct Key | Supported | Supported | `Supported` | OpenAI-compatible chat API; models can be discovered from your account |
+| **NVIDIA NIM** | Direct Key | Supported | Supported | `Supported` | OpenAI-compatible chat API |
 | **Custom API** | Endpoint Override | Compatible | Compatible | `Experimental` | User-configured gateway |
 
 > [!NOTE]
